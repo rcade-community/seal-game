@@ -27,6 +27,8 @@ background_mode = 1
 sky = SubResource("Sky_h2yge")
 ambient_light_source = 2
 ambient_light_color = Color(0.79836637, 0.7983663, 0.7983663, 1)
+tonemap_mode = 3
+tonemap_exposure = 0.4
 
 [node name="Node2D" type="Node" unique_id=422408999]
 

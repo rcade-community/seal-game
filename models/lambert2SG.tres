@@ -3,7 +3,7 @@
 [resource]
 resource_name = "lambert2SG"
 diffuse_mode = 3
-albedo_color = Color(0.61135894, 0.6113601, 0.61135894, 1)
+albedo_color = Color(0.49657345, 0.49657297, 0.4965732, 1)
 roughness = 0.0
 emission_enabled = true
 texture_filter = 2
